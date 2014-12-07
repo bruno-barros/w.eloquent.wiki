@@ -1,10 +1,15 @@
-# 1. Create the .env file.
+## 1. Clone repo
+`git clone https://github.com/bruno-barros/w.eloquent.git`
+
+## 2. Run composer
+`composer install`
+
+## 3. Create the .env file.
 
 For local environment: `.env.local.php`
 
 For production: `.env.php`
 
-.env*.php example
 ```
 <?php
 return array(
@@ -24,7 +29,7 @@ return array(
 );
 ```
 
-# 2. Install Wordpress
+## 4. Install Wordpress
 Access your home url and install Wordpress.
 
 You are done!
