@@ -6,4 +6,7 @@ The `cms` folder is the Wordpress installation. You shouldn't touch on it.
 
 Your focus will be on `src` folder where the framework and the base theme are.
 
-If you want to use Laravel as API or another pieces of your application, it should work as it normally does, but with the Wordpress API available inside it. See the `app/index.php`.
+If you want to use Laravel as API or as part of your application (rendering views), it should work as it normally does. Just point your browser to `/app`. You're running on Laravel with the Wordpress API available inside it. See the `app/index.php`. 
+
+You could change the folder name, or create a virtual host pointing to this folder.
+ `app.mydomain.com -> mydomain.com/app`
