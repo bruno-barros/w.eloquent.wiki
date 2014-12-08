@@ -10,3 +10,18 @@ If you want to use Laravel as API or as part of your application (rendering view
 
 You could change the folder name, or create a virtual host pointing to this folder.
  `app.mydomain.com -> mydomain.com/app`
+
+## Folder structure
+
+```
+/app // Laravel framework
+/cms // Wordpress installation
+
+/src/framework // w.eloquent framework, classes, support, plugins etc
+/src/themes/base // Your app, configs, controllers, models, views, assets etc
+/src/languages // Wordpress i18n
+/src/mu-plugins // Wordpress must use plugins initializations
+/src/plugins // Wordpress plugins
+/src/storage // All sort of cached files
+/src/uploads // Uploaded contents
+```
