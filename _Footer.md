@@ -1,0 +1,1 @@
+See the [Starter theme](https://github.com/bruno-barros/weloquent-starter-theme) for more advanced features.
